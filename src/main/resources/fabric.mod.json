@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "lightglow",
+  "version": "1.0.0",
+  "name": "LightGlow",
+  "description": "Adds glowing light items: a Light Orb that makes you glow and see in the dark, and Glow Dust.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.lightglow.LightGlowMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
